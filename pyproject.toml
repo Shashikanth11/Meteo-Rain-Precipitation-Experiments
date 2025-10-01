@@ -34,7 +34,7 @@ force-sort-within-sections = true
 [tool.poetry.dependencies]
 jupyterlab = "4.2.3"
 pandas = "2.2.2"
-scikit-learn = "1.5.1"
+scikit-learn = "^1.5.1"
 shash = "0.2.1"
 xgboost = "^3.0.5"
 pip = "^25.2"
